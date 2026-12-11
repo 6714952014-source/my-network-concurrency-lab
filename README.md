@@ -68,7 +68,8 @@ python Asynchronous/Asynchronous.py
 
 **ภาพผลลัพธ์การรัน**
 
-![ผลลัพธ์ Multithreading](./Multithreading/result.png)
+<img width="815" height="445" alt="result_mt png" src="https://github.com/user-attachments/assets/cb60a40c-ca35-4ddf-b6b3-9152e1a9b9a6" />
+
 
 > **คำอธิบาย:** จากภาพจะเห็นว่าข้อความ `Starting download` ของทุก URL ถูกพิมพ์ออกมาไล่เลี่ยกันทันที แสดงว่าแต่ละ Thread ทำงานขนานกันไปพร้อม ๆ กัน
 
@@ -78,7 +79,8 @@ python Asynchronous/Asynchronous.py
 
 **ภาพผลลัพธ์การรัน**
 
-![ผลลัพธ์ Asynchronous](./Asynchronous/result.png)
+<img width="1078" height="237" alt="result_async png" src="https://github.com/user-attachments/assets/5fae65a2-de43-4c71-82b3-36935c774efc" />
+
 
 > **คำอธิบาย:** โปรแกรมรันหลายงานพร้อมกันภายใต้ Event Loop เพียงตัวเดียว ช่วยลดภาระหน่วยความจำและ CPU จึงมีประสิทธิภาพสูงกว่าเมื่อต้องรองรับ connection จำนวนมาก
 
@@ -136,9 +138,7 @@ def button_click():
 
 **ภาพผลลัพธ์การรัน**
 
-![ผลลัพธ์ users.py](./project/result_users.png)
-
-![เนื้อหา log.txt](./project/result_log.png)
+<img width="983" height="440" alt="Screenshot 2026-12-11 121638" src="https://github.com/user-attachments/assets/ecd6dd31-3828-43a5-a2e6-0cce68a5544e" />
 
 > **คำอธิบาย:** `users.py` ใช้ Multithreading จำลองผู้ใช้ 10 คนกดปุ่มพร้อมกัน ทุก request ได้สถานะ `200` และบันทึกลง `log.txt` ครบทุกบรรทัดโดยไม่ปนกัน เพราะ `threading.Lock` ทำให้ทีละ Thread เท่านั้นที่เขียนไฟล์ได้
 
